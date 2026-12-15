@@ -128,7 +128,7 @@ Order: P1 → P2 → P3 → P4. P5–P13 can run alongside them (P6 before P7–
 | Parent area (gated) | Manage profiles, sound on/off, word-audio auto-play, audio downloads, save or share certificates, about/credits |
 
 ## 9. Working rules for Claude Code
-- **Ask Sami before acting if any instruction is unclear.** Once a plan is confirmed, keep the back-and-forth to a minimum.
+- **Ask Sami before acting if any instruction is unclear.** Once a plan is confirmed, keep the back-and-forth to a minimum: the §11 agents decide everything except the Sami-only gates.
 - Never change or "correct" the Quran text. Show it exactly as the source gives it.
 - Use the simplest option that works. Every new dependency must be justified in P13.
 - All art, mascot and animation must be original or properly licensed. No existing characters or brands.
@@ -137,4 +137,23 @@ Order: P1 → P2 → P3 → P4. P5–P13 can run alongside them (P6 before P7–
 - Finish each task with a 3-line summary: what was produced, the open questions, and the next task.
 
 ## 10. Out of scope for this phase
-Writing app code beyond the scaffold plan, recording new audio, cloud backup (Phase 2, if ever), store submission.
+Recording new audio, cloud backup (Phase 2, if ever), store submission. (App code is now allowed — Sami, 2026-12-15 — built through the §11 loop.)
+
+## 11. Agent workflow (Sami, 2026-12-15 — overrides "Sami signs off / picks" in §6)
+Agents live in `.claude/agents/`; run the loop with `/next [task-id] [--until <task-id>]`.
+
+| Step | Agent | Writes to `docs/work/<task-id>.md` |
+|---|---|---|
+| 1 Plan | `planner` | `## Plan`, Status PLANNED (or BLOCKED + questions) |
+| 2 Build | `coder` | code/docs + `## Build log`, Status BUILT |
+| 3 Review + check (parallel) | `reviewer`, `checker` | `## Review` PASS/CHANGES, `## Check` PASS/FAIL |
+| 4 Fix loop | `coder` | max 3 rounds, then NEEDS SAMI |
+| 5 Approve | `approver` | `## Approval`, APPROVED / REJECTED / NEEDS SAMI |
+| 6 Commit + push | orchestrator (main session) | only after APPROVED |
+
+**The approver gives final approval** in place of Sami, except for these **Sami-only gates** (things only he can do or legally decide):
+- Sending permission requests, and changing any licence verdict to **Use** (needs his written evidence in `docs/planning/evidence/`).
+- Creating store or developer accounts, accepting terms, signing in to QUL or other services, store submission, choosing the publisher.
+- Choosing the app name, mascot, palette and fonts (P6) — personal/brand choice.
+- Running the test sessions with real children (P14).
+Where a task hits a gate, the approver sets NEEDS SAMI and the loop moves to the next unblocked task.
