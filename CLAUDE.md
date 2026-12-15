@@ -25,6 +25,8 @@ Background spec: "Quran Vocabulary App – Product Spec v0.1" (Claude Doc, updat
 | D9 | **Stage = one Juz'.** Completing a stage (all lessons + passing the stage test) awards a certificate |
 | D10 | Profiles can be customised: nickname, avatar, favourite colour theme, age mode |
 | D11 | **A play button on every word** recites it in Arabic, in the MVP. Audio works offline: Juz' 30 and starter-pack audio ship with the app; each later stage's audio downloads once when that stage unlocks, then plays offline. No personal data is sent with the download |
+| D12 | **English meanings (`meaning_en`, `meaning_en_kids`) are written in-house**, using public-domain dictionaries (Lane's Lexicon; Penrice 1873) as reference, and checked by a qualified Arabic reviewer. Third-party word-by-word meanings are used only if written permission arrives (Sami, 2026-12-15) |
+| D13 | **Word audio: QuranHive word-by-word dataset (CC BY 4.0)** is the first choice. Fall-back: ayah audio cut with quran-align timings (CC BY 4.0), only with the reciter's/publisher's permission. QuranicAudio files are not used (personal use only) |
 
 ## 3. Kid-first design brief (apply to every screen)
 **Look and feel**
@@ -86,6 +88,7 @@ Certificate contents: the child's nickname, the stage name (for example "Juz' 30
 - Backup lemma source: QuranMorph (Birzeit): https://sina.birzeit.edu/quran
 - **Word audio:** options are per-word recordings, or ayah recitations cut at word timestamps (QUL offers recitations with word-level timing). The rights belong to the reciter or publisher; get written permission to bundle and redistribute.
 - Fonts, Lottie animations, sound effects and avatar art also need licences that allow free use in apps.
+- **Lemma source is the open risk:** every lemma dataset found derives from the Quranic Arabic Corpus, whose FAQ allows only non-commercial **research** use. Do not run the pipeline on lemma data until R4 (Corpus) or R1 (QUL) is answered. Contingency if both refuse: lemmatise by hand, Juz' by Juz', with a qualified reviewer (see `01-licences.md`).
 - **Do not build the pipeline on any data source until its licence is recorded in `docs/planning/01-licences.md`.** Draft permission requests for Sami to post or send himself. Never post or send them yourself.
 
 ## 6. Detailed planning phase — tasks and deliverables

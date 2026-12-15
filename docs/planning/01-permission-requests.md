@@ -43,8 +43,8 @@ Sami [contact]
 **Subject:** Using Quranic Arabic Corpus morphology in a free children's app
 
 {BLURB}
-The morphology file header says GPL and also "CHANGING IT IS NOT ALLOWED". We would read the file and produce a derived list of lemmas with their first occurrence, without changing the original file. Please could you confirm:
-1. whether a free, non-commercial educational app counts as permitted use;
+The morphology file header says GPL and also "CHANGING IT IS NOT ALLOWED". We would read the file and produce a derived list of lemmas with their first occurrence, without changing the original file. Your FAQ allows use "for research purposes" and "not for commercial purposes". Please could you confirm:
+1. whether a free, non-commercial educational app counts as permitted use. We are happy to frame it as an educational research project: we would publish the derived lemma list openly (GPL) with a short write-up that cites the Corpus as you request;
 2. whether the derived lemma list must also be released under GPL (we are happy to publish it), and whether distribution through app stores is acceptable;
 3. the credit wording you require.
 Sami [contact]
@@ -71,4 +71,10 @@ Sami [contact]
 **Subject:** Word-by-word recitation audio in a free children's app
 {BLURB}
 QUL credits you for the word-by-word recitations of Imam Wisam Sharieff. May we bundle those word clips in the app for offline playback, with credit?
+Sami [contact]
+
+## R9 — QuranHive (courtesy note; the licence is already CC BY 4.0)
+**Subject:** Using the QuranHive word-by-word audio in a free children's app
+{BLURB}
+We plan to use your CC BY 4.0 word-by-word audio dataset, with the credit you specify, and will respect your request about respectful use. To describe it correctly in the app, could you tell us the reciter's name and the riwayah (Hafs 'an 'Asim?), and whether the word numbering follows the Tanzil Uthmani text?
 Sami [contact]

@@ -7,16 +7,17 @@ Date checked: **2026-12-15** for every row. Verdicts: **Use** = OK to build on n
 | Item | Chosen / candidate | Verdict |
 |---|---|---|
 | Quran text | Tanzil Uthmani | **Use** (verified on tanzil.net) |
-| Morphology / lemmas | QUL word-lemma (derived from Quranic Arabic Corpus) | **Ask** |
-| English word-by-word | QUL English WBW (credited to QuranWBW.com) | **Ask** |
+| Morphology / lemmas | QUL word-lemma (derived from Quranic Arabic Corpus) | **Ask** — no openly licensed alternative found (see "Alternatives searched") |
+| English meanings | **Written in-house** (D12), using public-domain dictionaries as reference; QUL / QuranWBW meanings only if permission arrives | **Use** (in-house) · QUL WBW = **Ask** |
 | Fallback morphology | Quranic Arabic Corpus v0.4 | **Ask** |
 | Backup morphology | QuranMorph (Birzeit) | **Ask** (unverified – blocked) |
-| Word audio | QUL word-timed recitation / QuranWBW word audio / ReciteQuran | **Ask** (all three) |
+| Word audio | **QuranHive word-by-word audio (CC BY 4.0)**; fall-backs: QUL/EveryAyah ayah audio cut with quran-align timings, QuranWBW, ReciteQuran | **Use** (QuranHive, pending P4 quality check) · others **Ask** · QuranicAudio **Reject** |
 | Arabic Quran font | Amiri Quran (OFL) | **Use**; KFGQPC / QPC Hafs = **Ask** |
 | UI font | Nunito / Baloo 2 / Fredoka (OFL) | **Use** |
-| Lottie, sound effects, avatar art | Made in-house or commissioned | **Use** if made in-house; third-party libraries are unverified |
+| Lottie | In-house, or LottieFiles free files (Lottie Simple License) | **Use** |
+| Sound effects, avatar art | Made in-house or commissioned | **Use** (third-party packs not checked) |
 
-**Blocks P4:** morphology, English meanings and word audio are all **Ask**. Per CLAUDE.md §5, the pipeline cannot start until they are **Use**.
+**Blocks P4:** only the **lemma source** is still Ask (Corpus: "purely for research… not for commercial purposes"). Meanings and audio now have a Use route. Per CLAUDE.md §5, the pipeline cannot run on lemma data until R4 (Corpus) and R1 (QUL) come back.
 
 ## Detail
 | # | Source | URL | Licence | Redistrib. | Attribution text | Evidence (quote · where · date) | Verdict |
@@ -39,6 +40,12 @@ Date checked: **2026-12-15** for every row. Verdicts: **Use** = OK to build on n
 | 14 | Lottie animations | — | In-house: owned by the app | Y | none | Plan: make in-house or commission with a written assignment of rights. LottieFiles' free licence was **not read** (host not in the allowlist) | **Use** (in-house) · third-party = **Ask** |
 | 15 | Sound effects | — | In-house / commissioned | Y | none | Same approach as 14. CC0 packs were not checked | **Use** (in-house) · third-party = **Ask** |
 | 16 | Avatar art | — | Commissioned, rights assigned in writing | Y | Artist credit (optional) | No third-party art planned; the art follows the content rules in CLAUDE.md §3 | **Use** |
+| 17 | **QuranHive word-by-word audio** | github.com/quranhive/quran-word-by-word-audio | **CC BY 4.0** | **Y** (with credit) | "QuranHive Word-by-Word Audio Dataset — © QuranHive, licensed under CC BY 4.0" | README: "Licensed under CC BY 4.0 • Requires Attribution"; "All word-by-word pronunciation audio files as mp3 format from the full Qur'an"; "This dataset was produced and curated by QuranHive". Also a moral request: no mocking or satirical use (we comply). **Reciter and riwayah are not named** | **Use** — P4 must check 20 clips (Hafs, quality, word numbering vs Tanzil); courtesy note R9 |
+| 18 | quran-align word timings (Collin Fair) | github.com/cpfair/quran-align | **CC BY 4.0** (data) | Y | "Word timings: quran-align by Collin Fair, CC BY 4.0" | README: "These data files are licensed under a Creative Commons Attribution 4.0 International License". Words are defined by splitting Tanzil `quran-uthmani.txt` by spaces, which helps align word locations in P2 | **Use** (timings only; audio rights separate) |
+| 19 | EveryAyah ayah audio | https://everyayah.com | No terms on the site | Unclear | — | Home page lists files and timings only; no licence or terms text found | **Ask** (fall-back only) |
+| 20 | QuranicAudio.com | https://quranicaudio.com/about | Personal use only | **N** | — | "Mp3s on this site may be downloaded and used for personal use free of charge. However, you may not use these files for commercial purposes as many of these files have rules and regulations that prevent their sale… Many of them are hand ripped from cds." | **Reject** for bundling |
+| 21 | ReciteQuran.com | https://recitequran.com | — | Unclear | — | Host allowed, but the site returns HTTP 403 to automated requests | **Ask** (unverified) |
+| 22 | LottieFiles free animations | https://lottiefiles.com/page/license | Lottie Simple License (FL 9.13.21) | **Y**, including commercial use | Optional ("strongly encouraged") | "Permission is hereby granted, free of charge… to download, reproduce, modify, publish, distribute… such Files, including for commercial purposes… Use of Files without attributing the creator(s) of the Files is permitted". Conditions: redistribution stays under the same licence; no compiling Files to build a competing service | **Use** (check each file for content rules, §3) |
 | — | QUL platform code (FYI) | github.com/TarteelAI/quranic-universal-library | MIT | Y | — | LICENSE: "MIT License, Copyright (c) 2024-present Tarteel, Inc". **Covers the code only, not the data** | n/a |
 
 ## Notes for Sami
@@ -46,3 +53,10 @@ Date checked: **2026-12-15** for every row. Verdicts: **Use** = OK to build on n
 - Re-checked 2026-12-15 after hosts were allowed: tanzil.net and corpus.quran.com verified directly; quranwbw.com has no terms page; sina.birzeit.edu still unreachable (TLS error). Still outside the allowlist: reciteQuran.com, everyayah.com, quranicaudio.com, lottiefiles.com, KFGQPC site.
 - **Corpus FAQ restricts use to non-commercial research.** QUL credits its morphology to the Corpus, so R1 (QUL) and R4 (Corpus) must both come back before any lemma source can be Use.
 - GPL question (row 4): if the Corpus is the lemma source, the derived word list may have to be published under GPL. That could be fine for a free app, but you should decide it before P3.
+
+## Alternatives searched (2026-12-15)
+- **Lemmas:** GitHub search ("quran lemma", "quran morphology", "quranic arabic lemma dataset"). Every lemma dataset found is a fork of, or derived from, the Quranic Arabic Corpus (e.g. mustafa0x/quran-morphology, Abbas1997/QuranicMorphology, cltk/arabic_morphology_quranic-corpus). None has an independent open licence. QuranMorph (Birzeit) is still unreachable. **No free alternative exists today.**
+- **"Research" reading of the Corpus FAQ:** the FAQ allows research use and asks for "a citation in your research publication". A public app does not clearly fit that, so it stays **Ask** until the Corpus team says yes in writing (R4 now asks exactly this).
+- **Contingency if R4 and R1 are refused:** lemmatise by hand, one Juz' at a time, starting with Juz' 30. Use Tanzil words split as in quran-align, with a qualified Arabic reviewer and public-domain dictionaries (Lane's Lexicon; Penrice, *A Dictionary and Glossary of the Koran*, 1873). This is slow, but it is fully ours.
+- **Meanings:** we write all English meanings ourselves (D12). Reference: public-domain dictionaries (Lane, Penrice), which are public domain by age. Verify the copy and edition before use.
+- **Audio:** QuranHive (CC BY 4.0) is the first choice. QuranicAudio is rejected (personal use only).
