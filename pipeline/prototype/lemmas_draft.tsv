@@ -1,0 +1,57 @@
+key	lemma_ar	translit	root_ar	pos	meaning_en	meaning_en_kids	is_particle	is_proper_noun
+bi	بِ	bi	-	preposition	with; in; by	with / by	1	0
+ism	ٱسْم	ism	س م و	noun	name	name	0	0
+allah	ٱللَّه	Allāh	ا ل ه	proper noun	Allah (God)	Allah	0	1
+rahman	رَحْمَـٰن	raḥmān	ر ح م	adjective	the Most Gracious	the Most Kind to everyone	0	0
+rahim	رَحِيم	raḥīm	ر ح م	adjective	the Most Merciful	the Always Merciful	0	0
+hamd	حَمْد	ḥamd	ح م د	noun	praise	praise and thanks	0	0
+li	لِ	li	-	preposition	for; to; belongs to	for / belongs to	1	0
+rabb	رَبّ	rabb	ر ب ب	noun	Lord; Sustainer	Lord, the One who looks after us	0	0
+alam	عَـٰلَم	ʿālam	ع ل م	noun	world (pl. worlds)	worlds, everything that exists	0	0
+maalik	مَـٰلِك	mālik	م ل ك	noun	Master; Owner	Owner / Master	0	0
+yawm	يَوْم	yawm	ي و م	noun	day	day	0	0
+din	دِين	dīn	د ي ن	noun	judgement; recompense; religion	Judgement (Day of Judgement)	0	0
+iyya	إِيَّا	iyyā	-	pronoun	(object marker) You alone	You alone	1	0
+wa	وَ	wa	-	conjunction	and	and	1	0
+abada	عَبَدَ	ʿabada	ع ب د	verb	to worship	to worship	0	0
+istaana	ٱسْتَعَانَ	istaʿāna	ع و ن	verb	to seek help	to ask for help	0	0
+hada	هَدَىٰ	hadā	ه د ي	verb	to guide	to guide / show the way	0	0
+sirat	صِرَٰط	ṣirāṭ	ص ر ط	noun	path; way	path	0	0
+mustaqim	مُّسْتَقِيم	mustaqīm	ق و م	adjective	straight	straight	0	0
+alladhi	ٱلَّذِى	alladhī	-	relative pronoun	who; which; the one(s) who	who / the ones who	1	0
+anama	أَنْعَمَ	anʿama	ن ع م	verb	to bestow favour; to bless	to give blessings	0	0
+ala	عَلَىٰ	ʿalā	-	preposition	on; upon	on	1	0
+ghayr	غَيْر	ghayr	غ ي ر	noun	other than; not	not	0	0
+maghdub	مَغْضُوب	maghḍūb	غ ض ب	passive participle	those who have earned anger	those who made Allah angry	0	0
+la	لَا	lā	-	negative particle	not; no	no / not	1	0
+daall	ضَآلّ	ḍāll	ض ل ل	active participle	those who go astray	people who lost the right way	0	0
+qala	قَالَ	qāla	ق و ل	verb	to say (qul = Say!)	to say (Say!)	0	0
+adha	عَاذَ	ʿādha	ع و ذ	verb	to seek refuge	to ask for protection	0	0
+nas	نَاس	nās	ن و س	noun	people; mankind	people	0	0
+malik	مَلِك	malik	م ل ك	noun	King	King	0	0
+ilah	إِلَـٰه	ilāh	ا ل ه	noun	god; one who is worshipped	God, the One we worship	0	0
+min	مِن	min	-	preposition	from; of	from	1	0
+sharr	شَرّ	sharr	ش ر ر	noun	evil; harm	harm / bad things	0	0
+waswas	وَسْوَاس	waswās	و س و س	noun	the whisperer	the whisperer of bad ideas	0	0
+khannas	خَنَّاس	khannās	خ ن س	noun	the one who withdraws (and returns)	the one who sneaks away and hides	0	0
+waswasa	وَسْوَسَ	waswasa	و س و س	verb	to whisper (evil)	to whisper bad ideas	0	0
+fi	فِى	fī	-	preposition	in	in	1	0
+sadr	صَدْر	ṣadr	ص د ر	noun	chest; breast (pl. ṣudūr)	chest / heart	0	0
+jinna	جِنَّة	jinna	ج ن ن	noun	jinn	jinn, hidden beings made from fire	0	0
+falaq	فَلَق	falaq	ف ل ق	noun	daybreak	dawn / daybreak	0	0
+ma	مَا	mā	-	relative pronoun	what; that which	what	1	0
+khalaqa	خَلَقَ	khalaqa	خ ل ق	verb	to create	to create	0	0
+ghasiq	غَاسِق	ghāsiq	غ س ق	noun	darkness (of night)	dark night	0	0
+idha	إِذَا	idhā	-	particle	when	when	1	0
+waqaba	وَقَبَ	waqaba	و ق ب	verb	to settle; to spread (of darkness)	to spread over	0	0
+naffatha	نَفَّـٰثَة	naffātha	ن ف ث	noun	one who blows (on knots, in magic)	people who blow on knots to do magic	0	0
+uqda	عُقْدَة	ʿuqda	ع ق د	noun	knot (pl. ʿuqad)	knots	0	0
+hasid	حَاسِد	ḥāsid	ح س د	noun	envier	someone who is jealous	0	0
+hasada	حَسَدَ	ḥasada	ح س د	verb	to envy	to be jealous	0	0
+huwa	هُوَ	huwa	-	pronoun	he; He	He	1	0
+ahad	أَحَد	aḥad	ا ح د	noun	One; one	One (only one)	0	0
+samad	صَمَد	ṣamad	ص م د	noun	the Eternal Refuge	the One everyone needs, who needs no one	0	0
+lam	لَمْ	lam	-	negative particle	did not	did not	1	0
+walada	وَلَدَ	walada	و ل د	verb	to beget; to give birth (passive: to be born)	to have a child / to be born	0	0
+kana	كَانَ	kāna	ك و ن	verb	to be	to be	0	0
+kufuw	كُفُو	kufuw	ك ف ا	noun	equal; comparable	equal / the same as	0	0
